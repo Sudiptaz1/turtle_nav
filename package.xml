@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>turtle_nav</name>
+  <version>0.1.0</version>
+  <description>Turtlesim waypoint navigation with custom action, TF2, params, and tests.</description>
+  <maintainer email="you@example.com">Your Name</maintainer>
+  <license>MIT</license>
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <depend>rclpy</depend>
+  <depend>rclpy_action</depend>
+  <depend>rcl_interfaces</depend>
+  <depend>geometry_msgs</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>turtlesim</depend>
+  <depend>tf2_ros</depend>
+  <depend>tf2_geometry_msgs</depend>
+  <depend>ament_index_python</depend>
+  <test_depend>ament_pytest</test_depend>
+  <export/>
+</package>
